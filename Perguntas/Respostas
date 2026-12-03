@@ -1,0 +1,41 @@
+1. "Por que você criou a classe Heroi e classes como Mago ou Tank?"
+Como responder: "Para evitar repetir código. Tudo que é comum a 
+qualquer herói — como nome, classe, vida, ataque, ouro, farmar() 
+e atacar() — fica na classe pai Heroi, e cada rota cria sua classe 
+filha com o que tem de próprio."
+
+2. "Qual é o papel do extends e do super?"
+Como responder: "O extends faz a classe filha herdar propriedades 
+e métodos da classe pai. O super(...) chama o construtor da classe
+ pai para inicializar os atributos comuns antes de definir os 
+ atributos específicos da classe filha, como mana no Mago ou escudo 
+ no Tank."
+
+3. "Para que serve o #senha com o jogo da velha (#)?"
+Como responder: "Ele cria um campo privado na classe no JavaScript. 
+Assim, o código externo não altera a senha diretamente por engano 
+ou sem passar pelos métodos da classe, como confereSenha()."
+
+4. "Onde está o if/else e qual regra ele controla?"
+Como responder: "Ele controla as condições do jogo: verifica se o 
+herói tem ouro suficiente para comprarItem(), se o Mago tem mana 
+para usar magia(), evita que a vida fique negativa e define no final 
+se houve vitória ou derrota."
+
+5. "Qual a diferença prática entre o loop for e o loop while que 
+você usou?"
+Como responder: "Usei o for quando já sei que vou percorrer uma 
+coleção fechada, como o array de abates ou o array time de 5 heróis.
+ Usei o while na batalha porque não sei quantas rodadas exatas vão 
+ acontecer — ela repete enquanto o Lord tiver vida e ainda houver 
+ herói no time."
+
+6. "O que acontece no while quando um herói chega a 0 de vida?"
+Como responder: "Quando o Lord ataca e a vida do herói atual fica 
+menor ou igual a zero, o código exibe que ele foi eliminado e faz 
+i++, passando a vez para o próximo herói do array time."
+
+7. "Por que você colocou tudo em um único arquivo para o seminário?"
+Como responder: "Para facilitar a demonstração ao vivo no Codespaces 
+ou terminal, mantendo o fluxo completo visível do começo ao fim, da 
+criação do time até a batalha."

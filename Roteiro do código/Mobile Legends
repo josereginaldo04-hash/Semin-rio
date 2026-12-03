@@ -1,0 +1,41 @@
+1. Classe e Objetos
+O que apontar: a class Heroi com seu constructor e o array 
+time com new Mago(...), new Assassino(...), new Atirador(...), 
+new Soldado(...) e new Tank(...).
+
+O que falar: "A classe Heroi é o modelo base com os dados comuns,
+ como nome, classe, vida, ataque e ouro. Quando usamos new, criamos
+  os objetos de cada herói do time de Mobile Legends."
+
+2. Herança (extends e super)
+O que apontar: class Mago extends Heroi, class Tank extends Heroi 
+(e as outras rotas) chamando super(...) dentro do constructor.
+
+O que falar: "Com extends, as classes filhas herdam tudo de Heroi. 
+O super(...) repassa os dados comuns para o construtor da classe 
+pai e permite adicionar atributos próprios, como mana no Mago ou 
+escudo no Tank."
+
+3. Condições (if / else)
+O que apontar: comprarItem, magia e a verificação de vida/derrota 
+ou vitória.
+
+O que falar: "Usamos if/else para tomar decisões com base no estado 
+do jogo: por exemplo, só compra o item se o ouro for suficiente, 
+só usa magia se tiver mana, e ajusta a vida para não ficar negativa."
+
+4. Loop for
+O que apontar: o for (const heroi of time) e o for dentro de 
+mediaAbates().
+
+O que falar: "O for percorre a lista de abates para somar e 
+calcular a média, e também percorre o array time para fazer todos os 
+heróis farmarem, tentarem comprar item e exibirem a média."
+
+5. Loop while
+O que apontar: o while (lord.vida > 0 && i < time.length) que 
+controla as rodadas da batalha.
+
+O que falar: "O while repete as rodadas enquanto o Lord estiver 
+vivo e ainda houver herói no time. Quando o herói atual zera a vida, 
+somamos i++ para o próximo herói entrar na luta."
